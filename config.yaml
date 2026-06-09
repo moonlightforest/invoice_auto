@@ -1,0 +1,12 @@
+project_name: "办公用品"
+tax_code: "1060401990000000000"
+seller_bank: "1"
+seller_bank_account: "1"
+default_tax_rate: "0.01"
+amount_tolerance: 0.01
+taobao_invoice_url: "https://myseller.taobao.com/home.htm/merchant-invoice/"
+download_dir: "D:\\00#收集箱"
+browser_profile_dir: "D:\\AI-Codex\\invoice_auto\\.browser_profile"
+use_edge_channel: false
+taobao_download_timeout_seconds: 120
+taobao_retry_count: 1

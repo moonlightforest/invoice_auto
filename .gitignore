@@ -1,0 +1,51 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments and local package caches
+.venv/
+venv/
+env/
+
+# Browser login/profile data. Contains cookies and local browser state.
+.browser_profile/
+
+# Runtime logs and process state
+*.log
+*.pid
+download_monitor.log
+download_monitor.pid
+logs/
+automation/logs/
+automation/screenshots/
+
+# Sensitive Playwright storage snapshots
+*storage_state*.json
+taobao_storage_state.json
+
+# Generated invoice files and downloaded source files
+output/**
+archive/**
+input/taobao_export/**
+input/tax_template/**
+
+# Keep directory placeholders
+!output/.gitkeep
+!archive/.gitkeep
+!archive/已处理原始文件/.gitkeep
+!input/taobao_export/.gitkeep
+!input/tax_template/.gitkeep
+
+# Office temporary and browser partial downloads
+~$*
+*.tmp
+*.crdownload
+*.part
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
